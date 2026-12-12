@@ -26,11 +26,26 @@
 2. Open `Run_Linux_Forensics_Suite.desktop`. If the file manager asks, choose **Allow Launching** or mark the launcher executable.
 3. Keep the setup terminal open on first launch. The installer needs internet access and may request authorization for system packages. Later launches reuse the installed environment.
 
-You can also run this from the extracted folder.
+### Download and launch from the terminal
+
+With `curl` and `unzip` installed, run these commands as your regular user:
 
 ```bash
+cd "$HOME" &&
+curl --fail --location --output linux-forensic-examiner-source.zip \
+  https://github.com/CyberNiteshHub/linux-forensic-examiner/releases/latest/download/linux-forensic-examiner-source.zip &&
+unzip linux-forensic-examiner-source.zip &&
+cd linux-forensic-examiner &&
 bash launch.sh
 ```
+
+On first launch, the launcher installs missing dependencies and opens the app. It may ask for your `sudo` password to install system packages. To open the app again, run:
+
+```bash
+cd "$HOME/linux-forensic-examiner" && bash launch.sh
+```
+
+If you downloaded and extracted the ZIP manually, run `bash launch.sh` from the extracted project folder.
 
 Run the app as your regular desktop user. Optional protected cron reads and live packet capture can request authorization through the Linux desktop when required. See the [installation guide](INSTALLATION.md) for optional tools and troubleshooting.
 
