@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Linux Forensic Examiner
+Comment=Professional Linux Digital Forensics & Investigation Workstation
+Exec=bash -c "exec bash \\"\\$(dirname -- \\"\\$1\\")/../launch.sh\\" --desktop" lfe %k
+Terminal=false
+Categories=Security;Utility;System;

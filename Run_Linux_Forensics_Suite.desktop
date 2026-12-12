@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Linux Forensic Examiner
+Comment=Launch Linux Digital Forensics Investigation Workstation
+Exec=bash -c "exec bash \\"\\$(dirname -- \\"\\$1\\")/launch.sh\\" --desktop" lfe %k
+Icon=utilities-system-monitor
+Terminal=false
+Categories=Security;System;Utility;
+StartupNotify=true
